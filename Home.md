@@ -1,7 +1,7 @@
 # :house: Hausverwaltung Wiki
 
 **Willkommen zur offiziellen Wiki-Seite der Hausverwaltung!**  
-Hier finden Sie die vollständige **[Benutzerdokumentation.pdf](https://github.com/user-attachments/files/20239501/Benutzerdokumentation.pdf)** zur Anwendung – klar strukturiert, verständlich erklärt und immer aktuell.
+Hier finden Sie die vollständige **[Benutzerdokumentation.pdf](https://github.com/user-attachments/files/20239501/Benutzerdokumentation.pdf)** zur Anwendung.
 
 ---
 
